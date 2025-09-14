@@ -1,0 +1,309 @@
+        /* Navigation Styles */
+        /* .navbarEl {
+            width: 100%;
+            background: black;
+            z-index: 1000;
+            transition: all 700ms ease-in-out;
+        }
+
+        .navbarEl.scrolled {
+            background: black;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+            position: fixed;
+            top: 0;
+            transition: all 700ms ease-in-out;
+        } */
+        .navbarEl {
+            position: fixed;       /* hamesha fixed */
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: black;
+            box-shadow: none;
+            transform: translateY(152px);       /* start: upar chhupa hua */
+            transition:
+              transform 0.7s ease,
+              background 0.7s ease,
+              box-shadow 0.7s ease;
+            z-index: 1000;
+          }
+          
+          /* Scroll hone par */
+          .navbarEl.scrolled {
+            transform: translateY(0);           /* slide down */
+            background: black;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.15);
+          }
+        
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-linkEl {
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+            font-size: 1rem;
+            padding: 10px 25px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+      
+     
+        /* dropdownEl Styles */
+        .dropdownEl {
+            position: relative;
+        }
+
+        .dropdownEl-toggleEl {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .dropdownEl-arrow {
+            font-size: 0.7rem;
+            transition: transform 0.3s ease;
+        }
+
+        .dropdownEl:hover .dropdownEl-arrow {
+            transform: rotate(180deg);
+        }
+
+        .dropdownEl-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 250px;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            list-style: none;
+            padding: 10px 0;
+            margin-top: 10px;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .dropdownEl:hover .dropdownEl-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .dropdownEl-menu li {
+            margin: 0;
+        }
+
+        .dropdownEl-link {
+            display: block;
+            padding: 6px 20px;
+            color: #333;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .dropdownEl-link:hover {
+            background: #f1f1f1;
+            color: #000;
+            padding-left: 25px;
+        }
+
+        /* Mobile dropdownEl Styles */
+        .nav-menuEl.mobile .dropdownEl-menu {
+            position: static;
+            opacity: 1;
+            visibility: visible;
+            transform: none;
+            background: rgba(102, 126, 234, 0.1);
+            margin: 10px 0;
+            border-radius: 10px;
+            box-shadow: none;
+            border: none;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0;
+        }
+
+        .nav-menuEl.mobile .dropdownEl.active .dropdownEl-menu {
+            max-height: 300px;
+            padding: 10px 0;
+        }
+
+        .nav-menuEl.mobile .dropdownEl-link {
+            padding: 8px 20px;
+            font-size: 0.85rem;
+        }
+
+        .nav-menuEl.mobile .dropdownEl-link:hover {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding-left: 35px;
+        }
+
+        /* Mobile Menu Button */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            padding: 5px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .hamburger:hover {
+            background: rgba(102, 126, 234, 0.1);
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: #333;
+            margin: 3px 0;
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -6px);
+        }
+
+        /* Mobile Menu */
+        .nav-menuEl.mobile {
+            position: fixed;
+            top: 70px;
+            left: 0;
+            width: 100%;
+            height: calc(100vh - 70px);
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            padding: 20px 0;
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-menuEl.mobile.active {
+            transform: translateX(0);
+        }
+
+        .nav-menuEl.mobile .nav-item {
+            margin: 5px 0;
+            opacity: 0;
+            animation: slideInFromLeft 0.5s ease forwards;
+        }
+
+        .nav-menuEl.mobile .nav-item:nth-child(1) { animation-delay: 0.1s; }
+        .nav-menuEl.mobile .nav-item:nth-child(2) { animation-delay: 0.2s; }
+        .nav-menuEl.mobile .nav-item:nth-child(3) { animation-delay: 0.3s; }
+        .nav-menuEl.mobile .nav-item:nth-child(4) { animation-delay: 0.4s; }
+        .nav-menuEl.mobile .nav-item:nth-child(5) { animation-delay: 0.5s; }
+
+        @keyframes slideInFromLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menuEl:not(.mobile) {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .nav-container {
+                padding: 0 15px;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-container {
+                height: 60px;
+            }
+
+            .logo {
+                font-size: 1.3rem;
+            }
+
+            .nav-menuEl.mobile {
+                top: 60px;
+                height: calc(100vh - 60px);
+            }
+        }
+
+        /* Ensure mobile menu is always visible when active */
+        .nav-menuEl.mobile.active {
+            display: flex !important;
+        }
+
+        /* Content Section */
+        .content {
+            margin-top: 70px;
+            padding: 50px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .content h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .content p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        /* Focus styles for accessibility */
+        .nav-linkEl:focus {
+            outline: 2px solid #667eea;
+            outline-offset: 2px;
+        }
+
+        .hamburger:focus {
+            outline: 2px solid #667eea;
+            outline-offset: 2px;
+        }

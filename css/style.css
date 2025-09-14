@@ -1,0 +1,372 @@
+  *{
+    padding: 0;padding: 0;
+    box-sizing: border-box;
+  }
+  :root {
+    --primary-gold: #ffd700;
+    --dark-bg: #1a1a1a;
+    --text-light: #ffffff;
+    --text-dark: #333333;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--dark-bg);
+    color: var(--text-light);
+  }
+
+  h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+li,
+a,p {
+	margin: 0;
+}
+
+
+
+  .flex-auto {
+    flex: 0 0 auto;
+  }
+
+
+  .fs-14 {
+    font-size: 14px;
+  }
+
+  .fs-16 {
+    font-size: 16px;
+  }
+
+  .fs-18 {
+    font-size: 18px;
+  }
+
+  .fs-20 {
+    font-size: 20px;
+  }
+
+  .fs-22 {
+    font-size: 22px;
+  }
+
+  .fs-24 {
+    font-size: 24px;
+  }
+
+  .fs-26 {
+    font-size: 26px;
+  }
+
+  .fs-30 {
+    font-size: 30px;
+  }
+
+  .fs-32 {
+    font-size: 32px;
+  }
+
+  .fs-34 {
+    font-size: 34px;
+  }
+
+  .fs-36 {
+    font-size: 36px;
+  }
+
+  .fs-40 {
+    font-size: 40px;
+  }
+
+  .fs-48 {
+    font-size: 48px;
+  }
+
+  .w-fit {
+    width: fit-content;
+  }
+
+  .input_clr {
+    color: #88889b;
+  }
+
+  .cursor-pointer {
+    cursor: pointer;
+  }
+
+  /* CSS START */
+  .hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80'); 
+   background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+  }
+
+  .navbar {
+    background: rgba(26, 26, 26, 0.95) !important;
+    backdrop-filter: blur(10px);
+  }
+
+  .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-gold) !important;
+  }
+
+  .btn-gold {
+    background: linear-gradient(135deg, var(--primary-gold) 0%, #ffed4e 100%);
+    color: var(--text-dark);
+    border: none;
+    font-weight: 600;
+    padding: 12px 30px;
+    border-radius: 50px;
+    transition: all 0.3s;
+  }
+  .text-gold{
+    color: #fcba54cf;
+  }
+
+  .btn-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.3);
+    color: var(--text-dark);
+  }
+
+  .btn-outline-gold {
+    border: 2px solid var(--primary-gold);
+    color: var(--primary-gold);
+    background: transparent;
+    font-weight: 600;
+    padding: 10px 30px;
+    border-radius: 50px;
+    transition: all 0.3s;
+  }
+
+  .btn-outline-gold:hover {
+    background: var(--primary-gold);
+    color: var(--text-dark);
+  }
+
+  .section-title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-gold);
+    margin-bottom: 2rem;
+  }
+
+  .car-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s;
+    border: 2px solid rgba(255, 215, 0, 0.2);
+    height: 100%;
+  }
+
+  .car-card img{
+    height: 200px;
+    object-fit: cover;
+  }
+  .details_box{
+    max-height: 250px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  .flash_sec img{
+   height: 300px;
+    overflow: hidden;
+  }
+
+  .car-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(255, 215, 0, 0.2);
+  }
+
+  .car-image {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .price-tag {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+.mercedes{
+  filter: invert(1) brightness(99);
+}
+
+.invert-1{
+  filter: invert(1);
+}
+
+.brand-logo img{
+  width: 180px;
+  height: 100px;
+  object-fit: contain;
+}
+.testi_logo{
+  background-color: #ffc107;
+  width: 40px;
+  height:40px;
+  border-radius: 50%;
+}
+
+  .floating-icons {
+    position: fixed;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1000;
+  }
+
+  .floating-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--primary-gold);
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+  }
+
+  .floating-icon:hover {
+    transform: scale(1.1);
+    color: var(--text-dark);
+  }
+
+
+
+  .testimonial-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 2rem;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+  }
+
+  .footer {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    padding: 3rem 0 1rem;
+  }
+
+  .booking-form {
+   background: #fff;
+    border-radius: 20px;
+    padding: 2rem;
+  }
+
+  .form-control {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    color: white;
+    border-radius: 10px;
+  }
+
+  .form-select,.form-control{
+    padding: 10px;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+  }
+
+  .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .form-control:focus {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: var(--primary-gold);
+    color: white;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+  }
+
+  .badge-hot {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+  }
+
+  .badge-new {
+    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+  }
+
+
+  .search-bar {
+    background-color: #f1f1f1;
+  }
+
+  .search-bar input:focus {
+    box-shadow: unset;
+  }
+
+  .input_clr::placeholder {
+    color: #88889b;
+  }
+
+
+  .icon-wrapper {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, #d4af37, #f5e79e); /* Gold gradient */
+    color: #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+  }
+  
+  .card:hover .icon-wrapper {
+    transform: scale(1.1);
+  }
+  
+  .card:hover {
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    transition: 0.3s ease;
+  }
+  
+  .form_sec{
+    background:url("../img/footer_img.jpg") no-repeat center center/cover;
+  }
+
+  .form-label{
+    color: black;
+  }
+
+
+  .social_media a{
+    background-color: #fcba54cf;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+    color: #000 !important;
+    transition: all 700ms ease-in-out;
+  }
+
+  
+  .social_media a:hover{
+    background-color: #d4af37;
+  }
